@@ -49,7 +49,7 @@ ROLES = (
     ("soil", ("soil_data",)),
     ("weather", ("weather_data",)),
     ("ec", ("ec_data",)),
-    ("geno_numeric", ("_numerical",)),
+    ("geno_numeric", ("_numerical", "_numeric")),
     ("vcf", (".vcf",)),
 )
 CSV_ROLES = ("observed", "template", "trait", "meta", "soil", "weather", "ec")
